@@ -1,0 +1,94 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #ffd6e0, #cdb4db, #a2d2ff);
+}
+
+.header {
+    text-align: center;
+    padding: 25px;
+}
+
+.intro {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.9);
+    padding: 20px;
+    border-radius: 20px;
+}
+
+/* PLANO */
+.plano {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+.eje-x {
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    background: black;
+    top: 50%;
+}
+
+.eje-y {
+    position: absolute;
+    height: 100%;
+    width: 1px;
+    background: black;
+    left: 50%;
+}
+
+/* FIGURA */
+.box {
+    width: 30px;
+    height: 30px;
+    background: #ffafcc;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+
+/* ANIMACIONES */
+.animate.translate { animation: mover 3s infinite alternate; }
+.animate.rotate { animation: girar 3s infinite linear; }
+.animate.skew { animation: inclinar 3s infinite alternate; }
+.animate.scale { animation: crecer 3s infinite alternate; }
+
+@keyframes mover {
+    to { transform: translate(60px, -40px); }
+}
+
+@keyframes girar {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes inclinar {
+    to { transform: skew(25deg); }
+}
+
+@keyframes crecer {
+    to { transform: scale(1.8); }
+}
+
+button {
+    background: #ffd6e0;
+    border: none;
+    padding: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>TRANSFORMACIONES BIDIMENSIONALES</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>TRANSFORMACIONES BIDIMENSIONALES</h1>
+</header>
+<section class="intro">
+    <h2>¿Qué son?</h2>
+    <p>
+        Las transformaciones bidimensionales son operaciones matemáticas que permiten modificar 
+        figuras dentro de un plano cartesiano (ejes X y Y). Estas transformaciones pueden cambiar 
+        la posición, orientación, tamaño o forma de un objeto sin necesidad de reconstruirlo.
+    </p>
+    <p>
+        Son fundamentales en áreas como gráficos por computadora, animaciones, videojuegos y diseño web,
+        ya que permiten crear movimiento y efectos visuales de manera eficiente.
+    </p>
+</section>
+
+<main class="container">
+
+    <!-- TRASLACIÓN -->
+    <div class="card">
+        <h2>🔹 Traslación</h2>
+
+        <p><b>¿Qué es?</b> Es el desplazamiento de una figura de un punto a otro dentro del plano.</p>
+
+        <ul>
+            <li>No cambia forma ni tamaño</li>
+            <li>No cambia orientación</li>
+            <li>Se mueve en los ejes X y Y</li>
+        </ul>
+
+        <p><b>Ventajas:</b></p>
+        <ul>
+            <li>Permite mover objetos fácilmente</li>
+            <li>Se usa en animaciones y videojuegos</li>
+            <li>Es rápida y sencilla de aplicar</li>
+        </ul>
+
+        <button onclick="toggleAnim('translate')">Iniciar / Detener</button>
+
+        <div class="plano">
+            <div class="eje-x"></div>
+            <div class="eje-y"></div>
+            <div class="box translate"></div>
+        </div>
+    </div>
+
+    <!-- ROTACIÓN -->
+    <div class="card">
+        <h2>🔹 Rotación</h2>
+
+        <p><b>¿Qué es?</b> Es el giro de una figura alrededor de un punto fijo.</p>
+
+        <ul>
+            <li>Cambia orientación</li>
+            <li>Mantiene forma y tamaño</li>
+            <li>Se mide en grados</li>
+        </ul>
+
+        <p><b>Ventajas:</b></p>
+        <ul>
+            <li>Permite cambiar perspectiva</li>
+            <li>Muy usada en diseño gráfico</li>
+            <li>Genera efectos dinámicos</li>
+        </ul>
+
+        <button onclick="toggleAnim('rotate')">Iniciar / Detener</button>
+
+        <div class="plano">
+            <div class="eje-x"></div>
+            <div class="eje-y"></div>
+            <div class="box rotate"></div>
+        </div>
+    </div>
+
+    <!-- SESGADO -->
+    <div class="card">
+        <h2>🔹 Sesgado</h2>
+
+        <p><b>¿Qué es?</b> Es la inclinación de una figura modificando sus ángulos.</p>
+
+        <ul>
+            <li>Deforma la figura</li>
+            <li>Cambia ángulos internos</li>
+            <li>No mantiene perpendicularidad</li>
+        </ul>
+
+        <p><b>Ventajas:</b></p>
+        <ul>
+            <li>Permite efectos visuales interesantes</li>
+            <li>Se usa en animaciones</li>
+            <li>Simula perspectiva</li>
+        </ul>
+
+        <button onclick="toggleAnim('skew')">Iniciar / Detener</button>
+
+        <div class="plano">
+            <div class="eje-x"></div>
+            <div class="eje-y"></div>
+            <div class="box skew"></div>
+        </div>
+    </div>
+
+    <!-- ESCALAMIENTO -->
+    <div class="card">
+        <h2>🔹 Escalamiento</h2>
+
+        <p><b>¿Qué es?</b> Es el cambio de tamaño de una figura.</p>
+
+        <ul>
+            <li>Aumenta o reduce tamaño</li>
+            <li>Puede ser proporcional o no</li>
+            <li>Se aplica en X y Y</li>
+        </ul>
+
+        <p><b>Ventajas:</b></p>
+        <ul>
+            <li>Permite adaptar objetos</li>
+            <li>Útil en interfaces responsivas</li>
+            <li>Muy usado en animaciones</li>
+        </ul>
+
+        <button onclick="toggleAnim('scale')">Iniciar / Detener</button>
+
+        <div class="plano">
+            <div class="eje-x"></div>
+            <div class="eje-y"></div>
+            <div class="box scale"></div>
+        </div>
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
